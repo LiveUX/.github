@@ -56,12 +56,22 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="middle">
+      <a href="https://github.com/LiveUX/PageBuilderBundle">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LiveUX/PageBuilderBundle/main/docs/images/banner-dark.png">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LiveUX/PageBuilderBundle/main/docs/images/banner-light.png">
+          <img src="https://raw.githubusercontent.com/LiveUX/PageBuilderBundle/main/docs/images/banner-light.png" alt="LiveUX PageBuilderBundle" width="100%">
+        </picture>
+      </a>
+    </td>
+    <td width="50%" valign="middle">
       <h3>🧩 PageBuilderBundle</h3>
       <p>Zero-entity-coupling <strong>Visual Page Builder &amp; Hierarchy Sorter</strong> for Symfony UX — 16+ core blocks, <code>#[AsPageBlock]</code> discovery, DBAL/JSON storage, Draft/Publish &amp; Revisions, PageAuditor, SEO, A/B testing, and 12 languages (RTL).</p>
       <p>
         <a href="https://github.com/LiveUX/PageBuilderBundle"><img src="https://img.shields.io/badge/GitHub-PageBuilderBundle-18181B?style=flat-square&logo=github" alt="PageBuilderBundle"></a>
         <a href="https://liveux.github.io/PageBuilderBundle/"><img src="https://img.shields.io/badge/Playground-Live-7C3AED?style=flat-square" alt="Live Demo"></a>
+        <a href="https://www.youtube.com/watch?v=V1rEFFZAdB8"><img src="https://img.shields.io/badge/YouTube-1080p-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube Showcase"></a>
         <a href="https://github.com/LiveUX/PageBuilderBundle/tags"><img src="https://img.shields.io/github/v/tag/LiveUX/PageBuilderBundle?style=flat-square&color=0EA5E9" alt="Latest Tag"></a>
       </p>
     </td>
