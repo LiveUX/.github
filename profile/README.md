@@ -36,6 +36,7 @@
       <p>
         <a href="https://github.com/LiveUX/PageBuilderBundle"><img src="https://img.shields.io/badge/Repo-PageBuilderBundle-18181B?style=flat-square&logo=github" alt="PageBuilderBundle"></a>
         <a href="https://liveux.github.io/PageBuilderBundle/"><img src="https://img.shields.io/badge/Live-Demo-7C3AED?style=flat-square" alt="PageBuilder Demo"></a>
+        <a href="https://www.youtube.com/watch?v=V1rEFFZAdB8"><img src="https://img.shields.io/badge/YouTube-1080p-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube Showcase"></a>
         <a href="https://github.com/LiveUX/PageBuilderBundle/tags"><img src="https://img.shields.io/github/v/tag/LiveUX/PageBuilderBundle?style=flat-square&color=0EA5E9" alt="Release"></a>
       </p>
     </td>
