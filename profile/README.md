@@ -27,6 +27,7 @@
       <p>
         <a href="https://github.com/LiveUX/MenuBuilderBundle"><img src="https://img.shields.io/badge/Repo-MenuBuilderBundle-18181B?style=flat-square&logo=github" alt="MenuBuilderBundle"></a>
         <a href="https://liveux.github.io/MenuBuilderBundle/"><img src="https://img.shields.io/badge/Live-Demo-4F46E5?style=flat-square" alt="MenuBuilder Demo"></a>
+        <a href="https://youtu.be/X_r9l-xWM7k"><img src="https://img.shields.io/badge/YouTube-1080p-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="MenuBuilder YouTube Showcase"></a>
         <a href="https://github.com/LiveUX/MenuBuilderBundle/tags"><img src="https://img.shields.io/github/v/tag/LiveUX/MenuBuilderBundle?style=flat-square&color=0EA5E9" alt="Release"></a>
       </p>
     </td>
