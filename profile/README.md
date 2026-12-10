@@ -10,6 +10,7 @@
   <a href="https://liveux.github.io/MenuBuilderBundle/"><img src="https://img.shields.io/badge/MenuBuilder-Live_Demo-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MenuBuilder Live Demo"></a>
   <a href="https://liveux.github.io/PageBuilderBundle/"><img src="https://img.shields.io/badge/PageBuilder-Live_Demo-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PageBuilder Live Demo"></a>
   <a href="https://liveux.github.io/file-manager-playground/"><img src="https://img.shields.io/badge/FileManager-Live_Demo-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="FileManager Live Demo"></a>
+  <a href="https://liveux.github.io/CaptchaBundle/"><img src="https://img.shields.io/badge/Captcha-Live_Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Captcha Live Demo"></a>
   <a href="https://github.com/LiveUX?tab=repositories"><img src="https://img.shields.io/badge/All_Repos-Explore-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License"></a>
 </p>
@@ -56,7 +57,7 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="middle">
+    <td width="50%" valign="top">
       <a href="https://github.com/LiveUX/PageBuilderBundle">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LiveUX/PageBuilderBundle/main/docs/images/banner-dark.png">
@@ -64,8 +65,6 @@
           <img src="https://raw.githubusercontent.com/LiveUX/PageBuilderBundle/main/docs/images/banner-light.png" alt="LiveUX PageBuilderBundle" width="100%">
         </picture>
       </a>
-    </td>
-    <td width="50%" valign="middle">
       <h3>🧩 PageBuilderBundle</h3>
       <p>Zero-entity-coupling <strong>Visual Page Builder &amp; Hierarchy Sorter</strong> for Symfony UX — 16+ core blocks, <code>#[AsPageBlock]</code> discovery, DBAL/JSON storage, Draft/Publish &amp; Revisions, PageAuditor, SEO, A/B testing, and 12 languages (RTL).</p>
       <p>
@@ -75,18 +74,36 @@
         <a href="https://github.com/LiveUX/PageBuilderBundle/tags"><img src="https://img.shields.io/github/v/tag/LiveUX/PageBuilderBundle?style=flat-square&color=0EA5E9" alt="Latest Tag"></a>
       </p>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/LiveUX/CaptchaBundle">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LiveUX/CaptchaBundle/main/docs/images/banner-dark.png">
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LiveUX/CaptchaBundle/main/docs/images/banner-light.png">
+          <img src="https://raw.githubusercontent.com/LiveUX/CaptchaBundle/main/docs/images/banner-light.png" alt="LiveUX CaptchaBundle" width="100%">
+        </picture>
+      </a>
+      <h3>🛡️ CaptchaBundle</h3>
+      <p><strong>Hybrid CAPTCHA &amp; Bot Protection</strong> for Symfony 6.4 LTS, 7.x &amp; 8.x — self-hosted <strong>ALTCHA</strong> (Web Worker SHA-256 PoW, HKDF-SHA256, strict cross-form scope binding, atomic replay lock), <strong>Cloudflare Turnstile</strong>, invisible <strong>Honeypot</strong>, drop-in <code>CaptchaType</code>, <code>form_login</code> guard, 5 skins + dark mode, and LiveUX Web Profiler Hub.</p>
+      <p>
+        <a href="https://github.com/LiveUX/CaptchaBundle"><img src="https://img.shields.io/badge/GitHub-CaptchaBundle-18181B?style=flat-square&logo=github" alt="CaptchaBundle"></a>
+        <a href="https://liveux.github.io/CaptchaBundle/"><img src="https://img.shields.io/badge/Playground-Live-2563EB?style=flat-square" alt="Live Demo"></a>
+        <a href="https://github.com/LiveUX/CaptchaBundle/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/LiveUX/CaptchaBundle/ci.yml?style=flat-square&label=CI" alt="CI Status"></a>
+        <a href="https://github.com/LiveUX/CaptchaBundle/tags"><img src="https://img.shields.io/github/v/tag/LiveUX/CaptchaBundle?style=flat-square&color=0EA5E9" alt="Latest Tag"></a>
+      </p>
+    </td>
   </tr>
 </table>
 
 <br />
 
 <details>
-<summary><strong>📦 Explore the Complete Multi-Stack Repository Matrix (10 Repositories)</strong></summary>
+<summary><strong>📦 Explore the Complete Multi-Stack Repository Matrix (11 Repositories)</strong></summary>
 
 <br />
 
 | Repository | Stack | Highlights | Links |
 | :--- | :--- | :--- | :---: |
+| [**`CaptchaBundle`**](https://github.com/LiveUX/CaptchaBundle) | Symfony 6.4 / 7.x / 8.x · Stimulus | Hybrid CAPTCHA (Self-hosted ALTCHA Web Worker PoW, Cloudflare Turnstile &amp; Honeypot), `CaptchaType`, `form_login`, 5 skins + dark mode | [![Live](https://img.shields.io/badge/Live-Demo-2563EB?style=flat-square)](https://liveux.github.io/CaptchaBundle/) [![CI](https://img.shields.io/github/actions/workflow/status/LiveUX/CaptchaBundle/ci.yml?style=flat-square&label=CI)](https://github.com/LiveUX/CaptchaBundle/actions/workflows/ci.yml) [![Tag](https://img.shields.io/github/v/tag/LiveUX/CaptchaBundle?style=flat-square&color=0EA5E9)](https://github.com/LiveUX/CaptchaBundle/tags) |
 | [**`MenuBuilderBundle`**](https://github.com/LiveUX/MenuBuilderBundle) | Symfony 6.4 / 7.x / 8.x · Stimulus | 100+ searchable menus, nested pointer D&amp;D, 5 presets, Mega Menu, FileManager &amp; UX Icons bridges | [![Live](https://img.shields.io/badge/Live-Demo-4F46E5?style=flat-square)](https://liveux.github.io/MenuBuilderBundle/) [![Tag](https://img.shields.io/github/v/tag/LiveUX/MenuBuilderBundle?style=flat-square&color=0EA5E9)](https://github.com/LiveUX/MenuBuilderBundle/tags) |
 | [**`PageBuilderBundle`**](https://github.com/LiveUX/PageBuilderBundle) | Symfony 6.4 / 7.2 / 8.x · LiveComponent | Visual Studio, `#[AsPageBlock]`, DBAL/JSON storage, SEO, A/B Test, Hierarchy Sorter, 12 languages | [![Live](https://img.shields.io/badge/Live-Demo-7C3AED?style=flat-square)](https://liveux.github.io/PageBuilderBundle/) [![Tag](https://img.shields.io/github/v/tag/LiveUX/PageBuilderBundle?style=flat-square&color=0EA5E9)](https://github.com/LiveUX/PageBuilderBundle/tags) |
 | [**`FileManagerBundle`**](https://github.com/LiveUX/FileManagerBundle) | Symfony 6.4 / 7.x / 8.x | Native Symfony UX bundle, EasyAdmin 4/5, AssetMapper &amp; Encore, Cloud S3/R2/GCS | [![Live](https://img.shields.io/badge/Live-Demo-0EA5E9?style=flat-square)](https://liveux.github.io/file-manager-playground/) [![Packagist](https://img.shields.io/packagist/v/liveux/file-manager-bundle?style=flat-square&color=0EA5E9)](https://packagist.org/packages/liveux/file-manager-bundle) |
